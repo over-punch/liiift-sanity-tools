@@ -60,7 +60,8 @@ Most `@overpunch/*` packages below are **published on npm** (the table notes the
 |---|---|---|
 | [`@overpunch/deploy-vercel-from-sanity`](./deploy-vercel-from-sanity) | Trigger and monitor Vercel deployments with status, history, and build logs | Published on npm |
 | [`sanity-sales-portal`](./sanity-sales-portal) | Sales dashboard and analytics plugin | In-repo, not yet on npm |
-| [`sanity-renewals-authorization`](./sanity-renewals-authorization) | Renewal order management for subscription-based businesses | In-repo, not yet on npm |
+| [`@overpunch/sanity-custom-cart`](./sanity-custom-cart) | Custom Cart and Scanner Studio tools: staff build renewal, upgrade and custom carts, priced by the site's own rules, and send a checkout link | Published on npm |
+| [`sanity-renewals-authorization`](./sanity-renewals-authorization) | Renewal order management for subscription-based businesses. **Superseded by `@overpunch/sanity-custom-cart`**; kept for reference | In-repo, not on npm |
 | [`@overpunch/sanity-order-schema`](./sanity-order-schema) | Shared order schema for Liiift foundry studios | Private — internal use only |
 
 > **Notes on names & status.** The font manager directory is `sanity-font-uploader` but publishes as `@overpunch/sanity-font-manager`. `sanity-sales-portal` and `sanity-renewals-authorization` live in this repo and run in the test-studio, but are not yet published to npm — install them from source for now. `sanity-order-schema` is marked `private` and is intended for internal foundry use only.

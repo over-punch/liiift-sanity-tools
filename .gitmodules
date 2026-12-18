@@ -73,3 +73,6 @@
 [submodule "sanity-backup-monitor"]
 	path = sanity-backup-monitor
 	url = https://github.com/over-punch/sanity-backup-monitor.git
+[submodule "sanity-custom-cart"]
+	path = sanity-custom-cart
+	url = https://github.com/over-punch/sanity-custom-cart.git
