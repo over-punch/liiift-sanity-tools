@@ -33,7 +33,8 @@ This is a **monorepo of 14 Sanity plugins/tools**. Each tool lives in its own su
 | `sanity-export-data` | Export Sanity data to various formats |
 | `sanity-font-data-extractor` | Extract font metadata from uploaded files |
 | `sanity-font-management-suite` | Full font management UI for Sanity |
-| `sanity-custom-cart` | `@overpunch/sanity-custom-cart`: Custom Cart and Scanner tools (Darden first; TDF and MCKL next) |
+| `sanity-custom-cart` | `@overpunch/sanity-custom-cart`: Custom Cart Studio tool (Darden first; TDF and MCKL next) |
+| `sanity-scanner` | `@overpunch/sanity-scanner`: Scanner Studio tool, which finds licence upgrade candidates (extracted from Darden; not yet on npm) |
 | `sanity-renewals-authorization` | Old renewal scaffold, superseded by `sanity-custom-cart` |
 | `sanity-sales-portal` | Sales portal Sanity integration |
 | `sanity-search-and-delete` | Search documents and bulk delete |

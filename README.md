@@ -60,7 +60,8 @@ Most `@overpunch/*` packages below are **published on npm** (the table notes the
 |---|---|---|
 | [`@overpunch/deploy-vercel-from-sanity`](./deploy-vercel-from-sanity) | Trigger and monitor Vercel deployments with status, history, and build logs | Published on npm |
 | [`sanity-sales-portal`](./sanity-sales-portal) | Sales dashboard and analytics plugin | In-repo, not yet on npm |
-| [`@overpunch/sanity-custom-cart`](./sanity-custom-cart) | Custom Cart and Scanner Studio tools: staff build renewal, upgrade and custom carts, priced by the site's own rules, and send a checkout link | Published on npm |
+| [`@overpunch/sanity-custom-cart`](./sanity-custom-cart) | Custom Cart Studio tool: staff build renewal, upgrade and custom carts, priced by the site's own rules, and send a checkout link | Published on npm |
+| [`@overpunch/sanity-scanner`](./sanity-scanner) | Scanner Studio tool: ranks customers likely to need a licence upgrade, checks in with licensees, and caches website signals | Not yet on npm |
 | [`sanity-renewals-authorization`](./sanity-renewals-authorization) | Renewal order management for subscription-based businesses. **Superseded by `@overpunch/sanity-custom-cart`**; kept for reference | In-repo, not on npm |
 | [`@overpunch/sanity-order-schema`](./sanity-order-schema) | Shared order schema for Liiift foundry studios | Private — internal use only |
 
